@@ -1,0 +1,402 @@
+{
+	"version": 1,
+	"folders": [
+		{
+			"id": "folder_bf607926-6a0b-4165-a1a1-c95ad47267e5",
+			"createdAt": "2026-12-06T16:17:44.109Z",
+			"name": "Electronic Materials",
+			"parentId": null,
+			"importPath": "Electronic Materials"
+		},
+		{
+			"id": "folder_1b64f818-1a68-4a3a-8d5a-dbf72f079a35",
+			"createdAt": "2026-12-06T16:17:52.064Z",
+			"name": "Thesis",
+			"parentId": null,
+			"importPath": "Thesis"
+		},
+		{
+			"id": "folder_bd27aac7-690f-4b0f-a6c8-e52e357857af",
+			"createdAt": "2026-12-06T16:19:14.284Z",
+			"name": "Analytical Mechanics",
+			"parentId": null,
+			"importPath": "Mekanika Analytics"
+		},
+		{
+			"id": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f",
+			"createdAt": "2026-12-06T16:21:14.939Z",
+			"name": "Notes",
+			"parentId": "folder_bd27aac7-690f-4b0f-a6c8-e52e357857af",
+			"importPath": "Mekanika Analytics/Notes"
+		},
+		{
+			"id": "folder_c4f8e54d-be4f-44a3-ac36-93d6b9a1f5d6",
+			"createdAt": "2026-12-06T16:34:14.390Z",
+			"name": "Tugas",
+			"parentId": "folder_bd27aac7-690f-4b0f-a6c8-e52e357857af",
+			"importPath": "Mekanika Analytics/Tugas"
+		},
+		{
+			"id": "folder_82991f19-816f-46b0-95ea-07dbc27a6651",
+			"createdAt": "2026-12-06T16:38:10.963Z",
+			"name": "Tugas Submission",
+			"parentId": "folder_c4f8e54d-be4f-44a3-ac36-93d6b9a1f5d6",
+			"importPath": "Mekanika Analytics/Tugas/Tugas Submission"
+		},
+		{
+			"id": "folder_460fa059-0c78-4d3e-a24f-d39738570d96",
+			"createdAt": "2026-12-07T03:23:04.796Z",
+			"name": "Electrodynamics",
+			"parentId": null,
+			"importPath": "Electrodynamics"
+		},
+		{
+			"id": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909",
+			"createdAt": "2026-12-07T08:37:30.766Z",
+			"name": "Theoretical Physics (SR + GR + Gravity)",
+			"parentId": null,
+			"importPath": "Fisika Teoritik"
+		}
+	],
+	"placements": {
+		"src_570db457475f": {
+			"folderId": "folder_bd27aac7-690f-4b0f-a6c8-e52e357857af"
+		},
+		"src_1f42147e769c": {
+			"folderId": "folder_bd27aac7-690f-4b0f-a6c8-e52e357857af"
+		},
+		"src_eff200a6a099": {
+			"folderId": "folder_bd27aac7-690f-4b0f-a6c8-e52e357857af"
+		},
+		"src_9a13a6286709": {
+			"folderId": "folder_bd27aac7-690f-4b0f-a6c8-e52e357857af"
+		},
+		"src_24c68e461747": {
+			"folderId": "folder_bd27aac7-690f-4b0f-a6c8-e52e357857af"
+		},
+		"src_51aef9709efa": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_2795b381ffd4": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_663dd4359987": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_e118388c472e": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_d78536c098eb": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_2179dfecc384": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_1fc2fffd22fa": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_b4f94c9a1375": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_40d2692df225": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_828f438608d6": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_0dd9362acd6f": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_37392e647f6b": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_84296fa06a9f": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_109b052d8103": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_e6915a9971ff": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_d751fae120de": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_1ea5432cc0f9": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_6ab99f9e3178": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_2ed5a774b06d": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_492320a4043e": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_ae4f16e0bbd0": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_e9d92d19dbe4": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_e8d336be3baa": {
+			"folderId": "folder_95cf52f6-f242-4f11-9cb7-806d3a32ea8f"
+		},
+		"src_2f946462ab4b": {
+			"folderId": "folder_c4f8e54d-be4f-44a3-ac36-93d6b9a1f5d6"
+		},
+		"src_ee7033e13e91": {
+			"folderId": "folder_c4f8e54d-be4f-44a3-ac36-93d6b9a1f5d6"
+		},
+		"src_444290020463": {
+			"folderId": "folder_c4f8e54d-be4f-44a3-ac36-93d6b9a1f5d6"
+		},
+		"src_341cc217ceed": {
+			"folderId": "folder_c4f8e54d-be4f-44a3-ac36-93d6b9a1f5d6"
+		},
+		"src_015a838edfbe": {
+			"folderId": "folder_c4f8e54d-be4f-44a3-ac36-93d6b9a1f5d6"
+		},
+		"src_bdbd20183126": {
+			"folderId": "folder_c4f8e54d-be4f-44a3-ac36-93d6b9a1f5d6"
+		},
+		"src_7af41d17a609": {
+			"folderId": "folder_c4f8e54d-be4f-44a3-ac36-93d6b9a1f5d6"
+		},
+		"src_668c9295adef": {
+			"folderId": "folder_c4f8e54d-be4f-44a3-ac36-93d6b9a1f5d6"
+		},
+		"src_1056027bd123": {
+			"folderId": "folder_c4f8e54d-be4f-44a3-ac36-93d6b9a1f5d6"
+		},
+		"src_30cb726f7ac9": {
+			"folderId": "folder_c4f8e54d-be4f-44a3-ac36-93d6b9a1f5d6"
+		},
+		"src_0b6e2d4e0cc9": {
+			"folderId": "folder_c4f8e54d-be4f-44a3-ac36-93d6b9a1f5d6"
+		},
+		"src_81752d00506c": {
+			"folderId": "folder_c4f8e54d-be4f-44a3-ac36-93d6b9a1f5d6"
+		},
+		"src_c91676f0c091": {
+			"folderId": "folder_c4f8e54d-be4f-44a3-ac36-93d6b9a1f5d6"
+		},
+		"src_b01474db02a0": {
+			"folderId": "folder_c4f8e54d-be4f-44a3-ac36-93d6b9a1f5d6"
+		},
+		"src_023d02643a18": {
+			"folderId": "folder_82991f19-816f-46b0-95ea-07dbc27a6651"
+		},
+		"chat_mxc3r53h_2715f7e9": {
+			"folderId": "folder_bd27aac7-690f-4b0f-a6c8-e52e357857af"
+		},
+		"chat_mxcacp6y_6c21368f": {
+			"folderId": "folder_bd27aac7-690f-4b0f-a6c8-e52e357857af"
+		},
+		"chat_mxcb1g36_7bf22de6": {
+			"folderId": "folder_bd27aac7-690f-4b0f-a6c8-e52e357857af"
+		},
+		"chat_mxcp9ige_77a400e7": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_970cf969766e": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_42e04473977d": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_40eae9e0fe67": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_e7bd3ecc09fb": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_409ecad644fc": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_8e894ffc1727": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_61f106064935": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_b85d5047c91c": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_5a49b12e4b99": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_e8ce4a7863bd": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_fa9156c6c49f": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_09c250865aed": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"chat_mxcpz7ro_f70b817f": {
+			"folderId": "folder_bd27aac7-690f-4b0f-a6c8-e52e357857af"
+		},
+		"src_0ab45f829c81": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_279344b04da1": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_957c923d0580": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_af752da4dc98": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_597ce5310ca6": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_abaf754b470b": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_35bd71e21b35": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_61fb7258bcd2": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_23498891f154": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_4f308287170e": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_ddebe9ab3e55": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_ec31ed165729": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_7506800b4174": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_f194eab2b158": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_7f4b8342910b": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_9f3e268ed723": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_8fd34a2b89e4": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_ed92b05e26ea": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_248a4ba7ed55": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_0868ee9b5c22": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_39661f674829": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_45ebeda058aa": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_34b6f368a7f8": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_62ea14d025ca": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_f0fded4c73c8": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_16c3622950c6": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		},
+		"src_fdd2360eeae3": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_15693ffd719d": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_ec947e573f85": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_05e15a0a943a": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_9c845be9920f": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_4dfd44426df8": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_eb785240a78d": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_eda710c1991b": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_3d06b289f15b": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_d6dce2b2b923": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_d3c7a4dbe0cf": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_b1cf24ce3acf": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_03b8b85fc922": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_4763c5bf8cd6": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_3e0dcd11de94": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_e8e57ef65546": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_3c3c0d03cc5b": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_e54abc4d17a7": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_49e249dfacd3": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_a53f0532eef7": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_3c580f78f76c": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_6809f7e5b6a1": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_7a18b57d6979": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_21fbbe183de5": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_38d361349aca": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"src_4ed2b0a79ecb": {
+			"folderId": "folder_c1b924fc-382d-4632-8e39-cb9f53abf909"
+		},
+		"chat_mxd5rmbo_20b8ef80": {
+			"folderId": "folder_460fa059-0c78-4d3e-a24f-d39738570d96"
+		}
+	}
+}

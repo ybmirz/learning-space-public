@@ -1,0 +1,644 @@
+{
+ "src_570db457475f": {
+  "id": "src_570db457475f",
+  "course": "Mekanika Analytics",
+  "kind": "md",
+  "importedAt": "2026-12-06T16:19:14.287Z"
+ },
+ "src_1f42147e769c": {
+  "id": "src_1f42147e769c",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:19:19.496Z"
+ },
+ "src_eff200a6a099": {
+  "id": "src_eff200a6a099",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:19:20.054Z"
+ },
+ "src_9a13a6286709": {
+  "id": "src_9a13a6286709",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:19:48.119Z"
+ },
+ "src_24c68e461747": {
+  "id": "src_24c68e461747",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:21:10.726Z"
+ },
+ "src_51aef9709efa": {
+  "id": "src_51aef9709efa",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:21:14.943Z"
+ },
+ "src_2795b381ffd4": {
+  "id": "src_2795b381ffd4",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:22:40.958Z"
+ },
+ "src_663dd4359987": {
+  "id": "src_663dd4359987",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:23:04.667Z"
+ },
+ "src_e118388c472e": {
+  "id": "src_e118388c472e",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:23:51.368Z"
+ },
+ "src_d78536c098eb": {
+  "id": "src_d78536c098eb",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:23:54.769Z"
+ },
+ "src_2179dfecc384": {
+  "id": "src_2179dfecc384",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:24:07.198Z"
+ },
+ "src_1fc2fffd22fa": {
+  "id": "src_1fc2fffd22fa",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:24:51.703Z"
+ },
+ "src_b4f94c9a1375": {
+  "id": "src_b4f94c9a1375",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:26:05.017Z"
+ },
+ "src_40d2692df225": {
+  "id": "src_40d2692df225",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:26:07.048Z"
+ },
+ "src_828f438608d6": {
+  "id": "src_828f438608d6",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:26:11.985Z"
+ },
+ "src_0dd9362acd6f": {
+  "id": "src_0dd9362acd6f",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:26:46.760Z"
+ },
+ "src_37392e647f6b": {
+  "id": "src_37392e647f6b",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:27:21.220Z"
+ },
+ "src_84296fa06a9f": {
+  "id": "src_84296fa06a9f",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:27:53.501Z"
+ },
+ "src_109b052d8103": {
+  "id": "src_109b052d8103",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:28:06.604Z"
+ },
+ "src_e6915a9971ff": {
+  "id": "src_e6915a9971ff",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:28:48.469Z"
+ },
+ "src_d751fae120de": {
+  "id": "src_d751fae120de",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:29:19.315Z"
+ },
+ "src_1ea5432cc0f9": {
+  "id": "src_1ea5432cc0f9",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:29:47.179Z"
+ },
+ "src_6ab99f9e3178": {
+  "id": "src_6ab99f9e3178",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:30:02.791Z"
+ },
+ "src_2ed5a774b06d": {
+  "id": "src_2ed5a774b06d",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:31:05.051Z"
+ },
+ "src_492320a4043e": {
+  "id": "src_492320a4043e",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:31:40.306Z"
+ },
+ "src_ae4f16e0bbd0": {
+  "id": "src_ae4f16e0bbd0",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:31:56.367Z"
+ },
+ "src_e9d92d19dbe4": {
+  "id": "src_e9d92d19dbe4",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:33:04.623Z"
+ },
+ "src_e8d336be3baa": {
+  "id": "src_e8d336be3baa",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:33:25.358Z"
+ },
+ "src_2f946462ab4b": {
+  "id": "src_2f946462ab4b",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:34:14.427Z"
+ },
+ "src_ee7033e13e91": {
+  "id": "src_ee7033e13e91",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:34:19.225Z"
+ },
+ "src_444290020463": {
+  "id": "src_444290020463",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:34:39.133Z"
+ },
+ "src_341cc217ceed": {
+  "id": "src_341cc217ceed",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:34:45.405Z"
+ },
+ "src_015a838edfbe": {
+  "id": "src_015a838edfbe",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:35:08.922Z"
+ },
+ "src_bdbd20183126": {
+  "id": "src_bdbd20183126",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:35:17.016Z"
+ },
+ "src_7af41d17a609": {
+  "id": "src_7af41d17a609",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:35:35.290Z"
+ },
+ "src_668c9295adef": {
+  "id": "src_668c9295adef",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:35:43.426Z"
+ },
+ "src_1056027bd123": {
+  "id": "src_1056027bd123",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:35:49.380Z"
+ },
+ "src_30cb726f7ac9": {
+  "id": "src_30cb726f7ac9",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:36:21.988Z"
+ },
+ "src_0b6e2d4e0cc9": {
+  "id": "src_0b6e2d4e0cc9",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:36:48.394Z"
+ },
+ "src_81752d00506c": {
+  "id": "src_81752d00506c",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:37:05.863Z"
+ },
+ "src_c91676f0c091": {
+  "id": "src_c91676f0c091",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:37:13.195Z"
+ },
+ "src_b01474db02a0": {
+  "id": "src_b01474db02a0",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:37:31.876Z"
+ },
+ "src_023d02643a18": {
+  "id": "src_023d02643a18",
+  "course": "Mekanika Analytics",
+  "kind": "pdf",
+  "importedAt": "2026-12-06T16:38:10.988Z"
+ },
+ "src_970cf969766e": {
+  "id": "src_970cf969766e",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T03:23:04.812Z"
+ },
+ "src_42e04473977d": {
+  "id": "src_42e04473977d",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T03:23:05.299Z"
+ },
+ "src_40eae9e0fe67": {
+  "id": "src_40eae9e0fe67",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T03:23:06.643Z"
+ },
+ "src_e7bd3ecc09fb": {
+  "id": "src_e7bd3ecc09fb",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T03:24:06.553Z"
+ },
+ "src_409ecad644fc": {
+  "id": "src_409ecad644fc",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T03:27:37.157Z"
+ },
+ "src_8e894ffc1727": {
+  "id": "src_8e894ffc1727",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T03:27:58.537Z"
+ },
+ "src_61f106064935": {
+  "id": "src_61f106064935",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T03:29:14.472Z"
+ },
+ "src_b85d5047c91c": {
+  "id": "src_b85d5047c91c",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T03:32:31.759Z"
+ },
+ "src_5a49b12e4b99": {
+  "id": "src_5a49b12e4b99",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T03:32:49.160Z"
+ },
+ "src_e8ce4a7863bd": {
+  "id": "src_e8ce4a7863bd",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T03:38:15.876Z"
+ },
+ "src_fa9156c6c49f": {
+  "id": "src_fa9156c6c49f",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T03:41:37.486Z"
+ },
+ "src_09c250865aed": {
+  "id": "src_09c250865aed",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T03:42:27.692Z"
+ },
+ "src_0ab45f829c81": {
+  "id": "src_0ab45f829c81",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T03:48:58.000Z"
+ },
+ "src_279344b04da1": {
+  "id": "src_279344b04da1",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T03:49:20.855Z"
+ },
+ "src_957c923d0580": {
+  "id": "src_957c923d0580",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T03:49:53.704Z"
+ },
+ "src_af752da4dc98": {
+  "id": "src_af752da4dc98",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T03:53:03.455Z"
+ },
+ "src_597ce5310ca6": {
+  "id": "src_597ce5310ca6",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T03:53:57.003Z"
+ },
+ "src_abaf754b470b": {
+  "id": "src_abaf754b470b",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T03:57:47.346Z"
+ },
+ "src_35bd71e21b35": {
+  "id": "src_35bd71e21b35",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T04:02:35.774Z"
+ },
+ "src_61fb7258bcd2": {
+  "id": "src_61fb7258bcd2",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T04:02:52.374Z"
+ },
+ "src_23498891f154": {
+  "id": "src_23498891f154",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T04:07:05.556Z"
+ },
+ "src_4f308287170e": {
+  "id": "src_4f308287170e",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T04:09:12.334Z"
+ },
+ "src_ddebe9ab3e55": {
+  "id": "src_ddebe9ab3e55",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T04:14:10.329Z"
+ },
+ "src_ec31ed165729": {
+  "id": "src_ec31ed165729",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T04:14:45.164Z"
+ },
+ "src_7506800b4174": {
+  "id": "src_7506800b4174",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T04:19:34.188Z"
+ },
+ "src_f194eab2b158": {
+  "id": "src_f194eab2b158",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T04:23:25.291Z"
+ },
+ "src_7f4b8342910b": {
+  "id": "src_7f4b8342910b",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T04:25:17.490Z"
+ },
+ "src_9f3e268ed723": {
+  "id": "src_9f3e268ed723",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T04:29:28.051Z"
+ },
+ "src_8fd34a2b89e4": {
+  "id": "src_8fd34a2b89e4",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T04:31:33.191Z"
+ },
+ "src_ed92b05e26ea": {
+  "id": "src_ed92b05e26ea",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T04:35:01.286Z"
+ },
+ "src_248a4ba7ed55": {
+  "id": "src_248a4ba7ed55",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T04:38:58.115Z"
+ },
+ "src_0868ee9b5c22": {
+  "id": "src_0868ee9b5c22",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T04:39:43.138Z"
+ },
+ "src_39661f674829": {
+  "id": "src_39661f674829",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T04:46:44.904Z"
+ },
+ "src_45ebeda058aa": {
+  "id": "src_45ebeda058aa",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T04:49:51.452Z"
+ },
+ "src_34b6f368a7f8": {
+  "id": "src_34b6f368a7f8",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T04:56:52.714Z"
+ },
+ "src_62ea14d025ca": {
+  "id": "src_62ea14d025ca",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T05:04:13.206Z"
+ },
+ "src_f0fded4c73c8": {
+  "id": "src_f0fded4c73c8",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T05:08:55.459Z"
+ },
+ "src_16c3622950c6": {
+  "id": "src_16c3622950c6",
+  "course": "Electrodynamics",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T05:11:16.037Z"
+ },
+ "src_fdd2360eeae3": {
+  "id": "src_fdd2360eeae3",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T08:37:30.792Z"
+ },
+ "src_15693ffd719d": {
+  "id": "src_15693ffd719d",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T08:37:31.771Z"
+ },
+ "src_ec947e573f85": {
+  "id": "src_ec947e573f85",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T08:37:33.006Z"
+ },
+ "src_05e15a0a943a": {
+  "id": "src_05e15a0a943a",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T08:46:23.656Z"
+ },
+ "src_9c845be9920f": {
+  "id": "src_9c845be9920f",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T08:46:35.359Z"
+ },
+ "src_4dfd44426df8": {
+  "id": "src_4dfd44426df8",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T08:52:04.383Z"
+ },
+ "src_eb785240a78d": {
+  "id": "src_eb785240a78d",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T08:53:38.115Z"
+ },
+ "src_eda710c1991b": {
+  "id": "src_eda710c1991b",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T09:05:36.358Z"
+ },
+ "src_3d06b289f15b": {
+  "id": "src_3d06b289f15b",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T09:05:48.760Z"
+ },
+ "src_d6dce2b2b923": {
+  "id": "src_d6dce2b2b923",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T09:05:51.029Z"
+ },
+ "src_d3c7a4dbe0cf": {
+  "id": "src_d3c7a4dbe0cf",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T09:05:52.225Z"
+ },
+ "src_b1cf24ce3acf": {
+  "id": "src_b1cf24ce3acf",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T09:05:55.580Z"
+ },
+ "src_03b8b85fc922": {
+  "id": "src_03b8b85fc922",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T09:05:57.076Z"
+ },
+ "src_4763c5bf8cd6": {
+  "id": "src_4763c5bf8cd6",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T09:05:58.105Z"
+ },
+ "src_3e0dcd11de94": {
+  "id": "src_3e0dcd11de94",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T09:06:05.049Z"
+ },
+ "src_e8e57ef65546": {
+  "id": "src_e8e57ef65546",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T09:06:07.934Z"
+ },
+ "src_3c3c0d03cc5b": {
+  "id": "src_3c3c0d03cc5b",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T09:06:08.765Z"
+ },
+ "src_e54abc4d17a7": {
+  "id": "src_e54abc4d17a7",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T09:06:12.657Z"
+ },
+ "src_49e249dfacd3": {
+  "id": "src_49e249dfacd3",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T09:06:18.494Z"
+ },
+ "src_a53f0532eef7": {
+  "id": "src_a53f0532eef7",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T09:06:22.986Z"
+ },
+ "src_3c580f78f76c": {
+  "id": "src_3c580f78f76c",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T09:06:23.750Z"
+ },
+ "src_6809f7e5b6a1": {
+  "id": "src_6809f7e5b6a1",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T09:06:26.893Z"
+ },
+ "src_7a18b57d6979": {
+  "id": "src_7a18b57d6979",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T09:06:30.416Z"
+ },
+ "src_21fbbe183de5": {
+  "id": "src_21fbbe183de5",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T09:06:35.089Z"
+ },
+ "src_38d361349aca": {
+  "id": "src_38d361349aca",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T09:06:38.271Z"
+ },
+ "src_4ed2b0a79ecb": {
+  "id": "src_4ed2b0a79ecb",
+  "course": "Fisika Teoritik",
+  "kind": "pdf",
+  "importedAt": "2026-12-07T09:06:38.858Z"
+ }
+}
